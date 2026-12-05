@@ -1,6 +1,6 @@
 # Free AWS, AI and security certification practice questions (2026)
 
-Free, original practice questions with full explanations for **12 certification exams**: AWS AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, ISACA CCS and ISC2 AI Security, plus DVA-C03 and SAP-C03 in Spanish.
+Free, original practice questions with full explanations for **13 certification exams**: AWS AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, CompTIA Security+ SY0-801 (V8), ISACA CCS and ISC2 AI Security, plus DVA-C03 and SAP-C03 in Spanish.
 
 - 10 questions per exam, each with the correct answer, why every other option is wrong, and a link to the official documentation
 - Click **Show the answer and explanation** under each question to reveal the answer
@@ -19,6 +19,7 @@ Free, original practice questions with full explanations for **12 certification 
 | DVA-C03 | [10 free questions](dva-c03/README.md) | [AWS Developer Associate DVA-C03: 6 Practice Exams](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-practice-exams-2026/?referralCode=78D5DF1CE391019E7D8D) |
 | SOA-C03 | [10 free questions](soa-c03/README.md) | [AWS CloudOps Engineer Associate SOA-C03: 6 Practice Exams](https://www.udemy.com/course/aws-cloudops-engineer-associate-soa-c03-2-practice-exams/?referralCode=4E98D4352C984A628C55) |
 | SAP-C03 | [10 free questions](sap-c03/README.md) | [AWS Solutions Architect Pro SAP-C03: 6 Practice Exams](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-practice-exams/?referralCode=B06237D7B7ECC9F5DF31) |
+| CompTIA Security+ SY0-801 (V8) | [10 free questions](comptia-security-plus-sy0-801/README.md) | [CompTIA Security+ SY0-801 (V8): 6 Practice Exams 2026](https://www.udemy.com/course/comptia-security-sy0-801-v8-6-practice-exams-2026/?referralCode=65C4BC5D00F7C4479417) |
 | ISACA CCS | [10 free questions](isaca-ccs/README.md) | [ISACA CCS Cybersecurity Specialist: 6 Practice Exams](https://www.udemy.com/course/isaca-ccs-cybersecurity-specialist-6-practice-exams/?referralCode=3BE50D1032475A305DE7) |
 | ISC2 AI Security | [10 free questions](isc2-ai-security/README.md) | [ISC2 AI Security Certification: 6 Practice Exams (Pilot)](https://www.udemy.com/course/isc2-ai-security-pilot-6-practice-exams/?referralCode=211E4CA832BBB7BC78D6) |
 | DVA-C03 (español) | [10 free questions](dva-c03-es/README.md) | [AWS Developer Associate DVA-C03: 6 Exámenes de Práctica](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-examenes-de-practica/?referralCode=17288BC687ADC6DF289A) |
@@ -32,6 +33,6 @@ Free, original practice questions with full explanations for **12 certification 
 
 ## Disclosure
 
-The full practice courses linked above are ours (paid, on Udemy). This repository is free and stays free. It is not affiliated with or endorsed by AWS, ISACA or ISC2. AWS, ISACA and ISC2 names are trademarks of their owners. Questions were written with AI assistance and checked against the official documentation.
+The full practice courses linked above are ours (paid, on Udemy). This repository is free and stays free. It is not affiliated with or endorsed by AWS, CompTIA, ISACA or ISC2. AWS, CompTIA, Security+, ISACA and ISC2 names are trademarks of their owners. Questions were written with AI assistance and checked against the official documentation.
 
 Found a mistake? Open an issue with the question number and the documentation link.
