@@ -1,0 +1,37 @@
+# Free AWS, AI and security certification practice questions (2026)
+
+Free, original practice questions with full explanations for **12 certification exams**: AWS AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, ISACA CCS and ISC2 AI Security, plus DVA-C03 and SAP-C03 in Spanish.
+
+- 10 questions per exam, each with the correct answer, why every other option is wrong, and a link to the official documentation
+- Click **Show the answer and explanation** under each question to reveal the answer
+- Exam facts and domain weights checked against the official exam pages on 5 December 2026
+- No exam dumps: every question is original and written from the public exam guide
+
+## Exams
+
+| Exam | Questions | Full practice course |
+| --- | --- | --- |
+| AIP-C01 | [10 free questions](aip-c01/README.md) | [AWS Generative AI Developer Pro AIP-C01: 6 Practice Exams](https://www.udemy.com/course/aws-generative-ai-developer-pro-aip-c01-6-practice-exams-q/?referralCode=2A40552A3EDB3B34CC42) |
+| MLA-C02 | [10 free questions](mla-c02/README.md) | [AWS ML Engineer Associate MLA-C02: 6 Practice Exams](https://www.udemy.com/course/aws-ml-engineer-associate-mla-c02-6-practice-exams/?referralCode=923CE60F040A21A5B036) |
+| AIF-C01 | [10 free questions](aif-c01/README.md) | [AWS AI Practitioner AIF-C01: 6 Practice Exams](https://www.udemy.com/course/aws-ai-practitioner-aif-c01-6-practice-exams/?referralCode=696E243DCAADFAE2DCA7) |
+| SAA-C03 | [10 free questions](saa-c03/README.md) | [AWS Solutions Architect Associate SAA-C03: 6 Practice Exams](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-6-practice-exams-q/?referralCode=0CA3540A13F1C388F157) |
+| CLF-C02 | [10 free questions](clf-c02/README.md) | [AWS Cloud Practitioner CLF-C02: 6 Practice Exams](https://www.udemy.com/course/aws-cloud-practitioner-clf-c02-6-practice-exams/?referralCode=A620B6994455C8806799) |
+| DVA-C03 | [10 free questions](dva-c03/README.md) | [AWS Developer Associate DVA-C03: 6 Practice Exams](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-practice-exams-2026/?referralCode=78D5DF1CE391019E7D8D) |
+| SOA-C03 | [10 free questions](soa-c03/README.md) | [AWS CloudOps Engineer Associate SOA-C03: 6 Practice Exams](https://www.udemy.com/course/aws-cloudops-engineer-associate-soa-c03-2-practice-exams/?referralCode=4E98D4352C984A628C55) |
+| SAP-C03 | [10 free questions](sap-c03/README.md) | [AWS Solutions Architect Pro SAP-C03: 6 Practice Exams](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-practice-exams/?referralCode=B06237D7B7ECC9F5DF31) |
+| ISACA CCS | [10 free questions](isaca-ccs/README.md) | [ISACA CCS Cybersecurity Specialist: 6 Practice Exams](https://www.udemy.com/course/isaca-ccs-cybersecurity-specialist-6-practice-exams/?referralCode=3BE50D1032475A305DE7) |
+| ISC2 AI Security | [10 free questions](isc2-ai-security/README.md) | [ISC2 AI Security Certification: 6 Practice Exams (Pilot)](https://www.udemy.com/course/isc2-ai-security-pilot-6-practice-exams/?referralCode=211E4CA832BBB7BC78D6) |
+| DVA-C03 (español) | [10 free questions](dva-c03-es/README.md) | [AWS Developer Associate DVA-C03: 6 Exámenes de Práctica](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-examenes-de-practica/?referralCode=17288BC687ADC6DF289A) |
+| SAP-C03 (español) | [10 free questions](sap-c03-es/README.md) | [AWS Solutions Architect Pro SAP-C03: 6 Exámenes de Práctica](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-examenes-de-practica/?referralCode=194042605C9382DE95DC) |
+
+## How to use these questions
+
+1. Answer the question before you open the explanation.
+2. Read the explanation of **every** option, also when you were right. Exams reuse the same distractors.
+3. Follow the documentation link for every question you got wrong.
+
+## Disclosure
+
+The full practice courses linked above are ours (paid, on Udemy). This repository is free and stays free. It is not affiliated with or endorsed by AWS, ISACA or ISC2. AWS, ISACA and ISC2 names are trademarks of their owners. Questions were written with AI assistance and checked against the official documentation.
+
+Found a mistake? Open an issue with the question number and the documentation link.
