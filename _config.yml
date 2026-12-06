@@ -1,3 +1,17 @@
 title: Free AWS, AI and security certification practice questions
 description: Original practice questions with full explanations for AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, CompTIA Security+ SY0-801, CCNA 200-301 v2.0, ISACA CCS, ISC2 AI Security, EPA 608 and Microsoft AB-730.
 theme: jekyll-theme-minimal
+url: https://xyousri-dot.github.io
+baseurl: /aws-ai-cert-practice-questions
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-seo-tag
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+kramdown:
+  parse_block_html: true
