@@ -249,7 +249,7 @@ After removing the liquid, a large chiller still holds a significant weight of r
 
 ## More practice
 
-Full course with 500 questions (4 Universal mock exams of 100 questions, 25 per section, plus 2 focus tests on A2L/A3 refrigerants and leak repair): [EPA 608 Practice Exams 2027: Universal Certification Prep (Udemy)](https://www.udemy.com/course/epa-608-practice-exams-2027-universal-certification-prep/)
+Full course with 500 questions (4 Universal mock exams of 100 questions, 25 per section, plus 2 focus tests on A2L/A3 refrigerants and leak repair): [EPA 608 Practice Exams 2027: Universal Certification Prep (Udemy)](https://www.udemy.com/course/epa-608-practice-exams-2027-universal-certification-prep/?referralCode=E9BF4C2CA079EAE60B15)
 
 *Disclosure: the course is ours (paid, on Udemy). Not affiliated with or endorsed by the EPA or ESCO Institute. Questions were written with AI assistance and checked against 40 CFR Part 82, Subpart F. Some practical items (cylinder colors, fill limits, rupture-disc pressure) come from industry practice, not from the regulation.*
 

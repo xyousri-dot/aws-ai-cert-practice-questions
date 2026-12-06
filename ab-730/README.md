@@ -255,7 +255,7 @@ Analyst returns comparisons, tables, and charts. If a result is unclear, ask for
 
 ## More practice
 
-Full course with 360 questions in 6 timed exams of 60, weighted like the 20 October 2026 outline: [AB-730 Practice Exams: Microsoft 365 Copilot (Oct 2026) (Udemy)](https://www.udemy.com/course/ab-730-practice-exams-microsoft-365-copilot-oct-2026/)
+Full course with 360 questions in 6 timed exams of 60, weighted like the 20 October 2026 outline: [AB-730 Practice Exams: Microsoft 365 Copilot (Oct 2026) (Udemy)](https://www.udemy.com/course/ab-730-practice-exams-microsoft-365-copilot-oct-2026/?referralCode=B40366992C4D8D95BFE4)
 
 *Disclosure: the course is ours (paid, on Udemy). Not affiliated with or endorsed by Microsoft. Feature names in Microsoft Copilot change often; check Microsoft Learn before your exam. Questions were written with AI assistance from Microsoft Learn material.*
 
