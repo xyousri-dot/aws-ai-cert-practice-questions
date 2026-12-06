@@ -1,6 +1,6 @@
 # Free AWS, AI and security certification practice questions (2026)
 
-Free, original practice questions with full explanations for **14 certification exams**: AWS AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, CompTIA Security+ SY0-801 (V8), Cisco CCNA 200-301 v2.0, ISACA CCS and ISC2 AI Security, plus DVA-C03 and SAP-C03 in Spanish.
+Free, original practice questions with full explanations for **16 certification exams**: AWS AIP-C01, MLA-C02, AIF-C01, SAA-C03, CLF-C02, DVA-C03, SOA-C03, SAP-C03, CompTIA Security+ SY0-801 (V8), Cisco CCNA 200-301 v2.0, ISACA CCS, ISC2 AI Security, EPA 608 (Core, Type I, II, III) and Microsoft AB-730 (AI Business Professional), plus DVA-C03 and SAP-C03 in Spanish.
 
 - 10 questions per exam, each with the correct answer, why every other option is wrong, and a link to the official documentation
 - Click **Show the answer and explanation** under each question to reveal the answer
@@ -23,6 +23,8 @@ Free, original practice questions with full explanations for **14 certification 
 | CCNA 200-301 v2.0 | [10 free questions](ccna-200-301-v2/README.md) | [CCNA 200-301 v2.0 Practice Exams 2027: 6 Full Mock Exams](https://www.udemy.com/course/ccna-200-301-v20-practice-exams-2027-6-full-mock-exams/?referralCode=98D1572F9830F960A386) |
 | ISACA CCS | [10 free questions](isaca-ccs/README.md) | [ISACA CCS Cybersecurity Specialist: 6 Practice Exams](https://www.udemy.com/course/isaca-ccs-cybersecurity-specialist-6-practice-exams/?referralCode=3BE50D1032475A305DE7) |
 | ISC2 AI Security | [10 free questions](isc2-ai-security/README.md) | [ISC2 AI Security Certification: 6 Practice Exams (Pilot)](https://www.udemy.com/course/isc2-ai-security-pilot-6-practice-exams/?referralCode=211E4CA832BBB7BC78D6) |
+| EPA 608 (Universal) | [10 free questions](epa-608/README.md) | [EPA 608 Practice Exams 2027: Universal Certification Prep](https://www.udemy.com/course/epa-608-practice-exams-2027-universal-certification-prep/) |
+| Microsoft AB-730 (AI Business Professional) | [10 free questions](ab-730/README.md) | [AB-730 Practice Exams: Microsoft 365 Copilot (Oct 2026)](https://www.udemy.com/course/ab-730-practice-exams-microsoft-365-copilot-oct-2026/) |
 | DVA-C03 (español) | [10 free questions](dva-c03-es/README.md) | [AWS Developer Associate DVA-C03: 6 Exámenes de Práctica](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-examenes-de-practica/?referralCode=17288BC687ADC6DF289A) |
 | SAP-C03 (español) | [10 free questions](sap-c03-es/README.md) | [AWS Solutions Architect Pro SAP-C03: 6 Exámenes de Práctica](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-examenes-de-practica/?referralCode=194042605C9382DE95DC) |
 
@@ -34,6 +36,6 @@ Free, original practice questions with full explanations for **14 certification 
 
 ## Disclosure
 
-The full practice courses linked above are ours (paid, on Udemy). This repository is free and stays free. It is not affiliated with or endorsed by AWS, CompTIA, Cisco, ISACA or ISC2. AWS, CompTIA, Security+, Cisco, CCNA, ISACA and ISC2 names are trademarks of their owners. Questions were written with AI assistance and checked against the official documentation.
+The full practice courses linked above are ours (paid, on Udemy). This repository is free and stays free. It is not affiliated with or endorsed by AWS, CompTIA, Cisco, ISACA, ISC2, Microsoft or the EPA. AWS, CompTIA, Security+, Cisco, CCNA, ISACA, ISC2, Microsoft, Copilot and EPA names are trademarks of their owners. Questions were written with AI assistance and checked against the official documentation.
 
 Found a mistake? Open an issue with the question number and the documentation link.
