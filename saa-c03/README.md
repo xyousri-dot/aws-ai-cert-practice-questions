@@ -280,4 +280,10 @@ Full course with 6 timed practice exams: [AWS Solutions Architect Associate SAA-
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
 
+## Related free question sets
+
+- [AWS Cloud Practitioner CLF-C02: 10 free practice questions](../clf-c02/README.md)
+- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/README.md)
+- [AWS Solutions Architect Professional SAP-C03: 10 free practice questions](../sap-c03/README.md)
+
 [← All certifications](../README.md)

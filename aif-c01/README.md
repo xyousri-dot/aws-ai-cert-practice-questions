@@ -279,4 +279,10 @@ Full course with 6 timed practice exams: [AWS AI Practitioner AIF-C01: 6 Practic
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
 
+## Related free question sets
+
+- [AWS Cloud Practitioner CLF-C02: 10 free practice questions](../clf-c02/README.md)
+- [AWS ML Engineer Associate MLA-C02: 10 free practice questions](../mla-c02/README.md)
+- [AWS Generative AI Developer Pro AIP-C01: 10 free practice questions](../aip-c01/README.md)
+
 [← All certifications](../README.md)
