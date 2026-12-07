@@ -280,4 +280,10 @@ Full course with 6 timed practice exams: [AWS Developer Associate DVA-C03: 6 Pra
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
 
+## Related free question sets
+
+- [AWS Solutions Architect Associate SAA-C03: 10 free practice questions](../saa-c03/README.md)
+- [AWS CloudOps Engineer Associate SOA-C03: 10 free practice questions](../soa-c03/README.md)
+- [AWS Generative AI Developer Pro AIP-C01: 10 free practice questions](../aip-c01/README.md)
+
 [← All certifications](../README.md)
