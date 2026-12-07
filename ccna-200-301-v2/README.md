@@ -266,3 +266,10 @@ The full course has **6 timed practice exams, 60 questions each (360 in total)**
 [CCNA 200-301 v2.0 Practice Exams 2027: 6 Full Mock Exams (Udemy)](https://www.udemy.com/course/ccna-200-301-v20-practice-exams-2027-6-full-mock-exams/?referralCode=98D1572F9830F960A386)
 
 This repository is free and stays free. The full practice course is ours (paid, on Udemy). It is not affiliated with, endorsed by or sponsored by Cisco Systems, Inc. Cisco and CCNA are trademarks of Cisco Systems, Inc. Questions were written with AI assistance and checked against the official exam topics and the linked sources.
+
+## Related free question sets
+
+- [CompTIA Security+ SY0-801 (V8): 10 free practice questions](../comptia-security-plus-sy0-801/README.md)
+- [ISACA CCS Cybersecurity Specialist: 10 free practice questions](../isaca-ccs/README.md)
+
+[← All certifications](../README.md)

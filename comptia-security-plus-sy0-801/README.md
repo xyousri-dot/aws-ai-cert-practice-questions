@@ -264,4 +264,10 @@ Source: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 
 *Not affiliated with or endorsed by CompTIA. CompTIA and Security+ are trademarks of CompTIA, Inc. Questions were written with AI assistance and checked against the sources linked in each answer.*
 
+## Related free question sets
+
+- [Cisco CCNA 200-301 v2.0: 10 free practice questions](../ccna-200-301-v2/README.md)
+- [ISACA CCS Cybersecurity Specialist: 10 free practice questions](../isaca-ccs/README.md)
+- [ISC2 AI Security Certification (Pilot): 10 free practice questions](../isc2-ai-security/README.md)
+
 [Back to all exams](../README.md)

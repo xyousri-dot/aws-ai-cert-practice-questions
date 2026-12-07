@@ -260,4 +260,10 @@ Full course with 6 timed practice exams: [ISACA CCS Cybersecurity Specialist: 6 
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
 
+## Related free question sets
+
+- [CompTIA Security+ SY0-801 (V8): 10 free practice questions](../comptia-security-plus-sy0-801/README.md)
+- [ISC2 AI Security Certification (Pilot): 10 free practice questions](../isc2-ai-security/README.md)
+- [Cisco CCNA 200-301 v2.0: 10 free practice questions](../ccna-200-301-v2/README.md)
+
 [← All certifications](../README.md)

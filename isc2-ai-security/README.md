@@ -260,4 +260,10 @@ Full course with 6 timed practice exams: [ISC2 AI Security Certification: 6 Prac
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
 
+## Related free question sets
+
+- [ISACA CCS Cybersecurity Specialist: 10 free practice questions](../isaca-ccs/README.md)
+- [CompTIA Security+ SY0-801 (V8): 10 free practice questions](../comptia-security-plus-sy0-801/README.md)
+- [AWS AI Practitioner AIF-C01: 10 free practice questions](../aif-c01/README.md)
+
 [← All certifications](../README.md)
