@@ -285,6 +285,6 @@ Full course with 6 timed practice exams: [AWS Generative AI Developer Pro AIP-C0
 
 - [AWS ML Engineer Associate MLA-C02: 10 free practice questions](../mla-c02/README.md)
 - [AWS AI Practitioner AIF-C01: 10 free practice questions](../aif-c01/README.md)
-- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/README.md)
+- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/)
 
 [← All certifications](../README.md)

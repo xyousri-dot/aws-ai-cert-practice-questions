@@ -284,6 +284,6 @@ Full course with 6 timed practice exams: [AWS Cloud Practitioner CLF-C02: 6 Prac
 
 - [AWS AI Practitioner AIF-C01: 10 free practice questions](../aif-c01/README.md)
 - [AWS Solutions Architect Associate SAA-C03: 10 free practice questions](../saa-c03/README.md)
-- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/README.md)
+- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/)
 
 [← All certifications](../README.md)

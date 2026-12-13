@@ -283,7 +283,7 @@ Full course with 6 timed practice exams: [AWS Solutions Architect Associate SAA-
 ## Related free question sets
 
 - [AWS Cloud Practitioner CLF-C02: 10 free practice questions](../clf-c02/README.md)
-- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/README.md)
-- [AWS Solutions Architect Professional SAP-C03: 10 free practice questions](../sap-c03/README.md)
+- [AWS Developer Associate DVA-C03: 10 free practice questions](../dva-c03/)
+- [AWS Solutions Architect Professional SAP-C03: 10 free practice questions](../sap-c03/)
 
 [← All certifications](../README.md)
