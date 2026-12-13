@@ -1,3 +1,9 @@
+---
+title: "Examen SAP-C03: preguntas en español 2026 con respuestas"
+description: "Preguntas del examen SAP-C03 en español 2026, gratis y con respuestas explicadas. 10 preguntas originales de AWS Solutions Architect Professional."
+last_modified_at: 2026-12-13
+---
+
 # SAP-C03 (español): 10 preguntas de práctica con explicación
 
 10 preguntas originales para el examen **AWS Certified Solutions Architect – Professional, en español**, escritas a partir de la [guía oficial del examen](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html). Cada pregunta tiene la explicación de todas las opciones y un enlace a la documentación de AWS. No son preguntas reales del examen.
@@ -261,5 +267,30 @@ Fuente: https://docs.aws.amazon.com/es_es/r53recovery/latest/dg/routing-control.
 Curso completo con 6 exámenes de práctica: [AWS Solutions Architect Pro SAP-C03: 6 Exámenes de Práctica (Udemy)](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-examenes-de-practica/?referralCode=194042605C9382DE95DC)
 
 *Aviso: el curso es nuestro. No está afiliado ni respaldado por AWS. Preguntas escritas con ayuda de IA y comprobadas con la documentación oficial.*
+
+## Más práctica de SAP-C03 y DVA-C03
+
+- [SAP-C03 en español: cómo leer los escenarios largos y 3 preguntas explicadas (dev.to)](https://dev.to/getnivaro/sap-c03-en-espanol-como-leer-los-escenarios-largos-y-3-preguntas-de-practica-explicadas-5afm)
+- [SAP-C03 practice questions in English](../sap-c03/)
+- [DVA-C03 preguntas en español](../dva-c03-es/)
+- [Exámenes de práctica SAP-C03 en español: 6 exámenes completos (Udemy)](https://www.udemy.com/course/aws-solutions-architect-pro-sap-c03-6-examenes-de-practica/?referralCode=194042605C9382DE95DC)
+
+## Preguntas frecuentes sobre el SAP-C03
+
+**¿Se puede hacer el examen SAP-C03 en español?**
+Sí. El SAP-C03 está disponible en español (Latinoamérica), además de inglés, japonés, coreano, portugués (Brasil) y chino simplificado.
+
+**¿Cuántas preguntas tiene el SAP-C03?**
+75 preguntas en 180 minutos. 65 cuentan para la nota y 10 no. La nota mínima para aprobar es 750 sobre 1000.
+
+**¿Son gratis estas preguntas de práctica?**
+Sí. Las 10 preguntas de esta página son gratis y cada una explica la respuesta correcta y por qué fallan las demás opciones.
+
+**¿Dónde encuentro exámenes de práctica completos del SAP-C03 en español?**
+Los 6 exámenes de práctica del SAP-C03 en español de Rayan Alami en Udemy tienen 75 preguntas cada uno, con explicación de todas las opciones.
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se puede hacer el examen SAP-C03 en español?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El SAP-C03 está disponible en español (Latinoamérica), además de inglés, japonés, coreano, portugués (Brasil) y chino simplificado."}}, {"@type": "Question", "name": "¿Cuántas preguntas tiene el SAP-C03?", "acceptedAnswer": {"@type": "Answer", "text": "75 preguntas en 180 minutos. 65 cuentan para la nota y 10 no. La nota mínima para aprobar es 750 sobre 1000."}}, {"@type": "Question", "name": "¿Son gratis estas preguntas de práctica?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las 10 preguntas de esta página son gratis y cada una explica la respuesta correcta y por qué fallan las demás opciones."}}, {"@type": "Question", "name": "¿Dónde encuentro exámenes de práctica completos del SAP-C03 en español?", "acceptedAnswer": {"@type": "Answer", "text": "Los 6 exámenes de práctica del SAP-C03 en español de Rayan Alami en Udemy tienen 75 preguntas cada uno, con explicación de todas las opciones."}}]}
+<\/script>
 
 [← Todas las certificaciones](../README.md)

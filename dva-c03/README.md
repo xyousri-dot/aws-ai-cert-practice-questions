@@ -1,3 +1,9 @@
+---
+title: "DVA-C03 Practice Exam: Free Questions 2026 with Answers"
+description: "Free DVA-C03 practice exam questions for 2026 with answers and explanations. 10 original AWS Developer Associate questions, plus exam facts and domain weights."
+last_modified_at: 2026-12-13
+---
+
 # DVA-C03 practice questions: 10 free questions with explanations
 
 10 original practice questions for the **AWS Certified Developer – Associate** exam, written from the [official exam outline](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html). Every question explains every answer option and links to the official documentation. These are not real exam questions.
@@ -279,6 +285,31 @@ Source: https://docs.aws.amazon.com/lambda/latest/dg/configuration-concurrency.h
 Full course with 6 timed practice exams: [AWS Developer Associate DVA-C03: 6 Practice Exams (Udemy)](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-practice-exams-2026/?referralCode=78D5DF1CE391019E7D8D)
 
 *Disclosure: the course is ours. Not affiliated with or endorsed by AWS, ISACA or ISC2. Questions written with AI assistance and checked against the official documentation.*
+
+## More DVA-C03 and SAP-C03 practice
+
+- [DVA-C03 study guide: what changed, what to practise, and 3 practice questions (dev.to)](https://dev.to/getnivaro/dva-c03-study-guide-what-changed-what-to-practise-and-3-practice-questions-with-explanations-1bgi)
+- [DVA-C03 preguntas en español: 10 preguntas gratis](../dva-c03-es/)
+- [SAP-C03 practice questions](../sap-c03/)
+- [DVA-C03 practice exams: 6 full timed exams (Udemy)](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-practice-exams-2026/?referralCode=78D5DF1CE391019E7D8D)
+
+## DVA-C03 FAQ
+
+**How many questions are on the DVA-C03 exam?**
+65 questions in 130 minutes. 50 are scored and 15 are unscored, and the passing score is 720 out of 1000.
+
+**What changed in DVA-C03 compared with DVA-C02?**
+DVA-C03 replaced DVA-C02 on 1 December 2026. Most of the exam is still Lambda, API Gateway, DynamoDB, messaging and CI/CD, with new security topics around AI services.
+
+**Are these DVA-C03 practice questions free?**
+Yes. The 10 questions on this page are free, and every one shows the correct answer and why each other option is wrong.
+
+**Where can I take full DVA-C03 practice exams?**
+The 6 timed DVA-C03 practice exams by Rayan Alami on Udemy each explain every answer option.
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many questions are on the DVA-C03 exam?", "acceptedAnswer": {"@type": "Answer", "text": "65 questions in 130 minutes. 50 are scored and 15 are unscored, and the passing score is 720 out of 1000."}}, {"@type": "Question", "name": "What changed in DVA-C03 compared with DVA-C02?", "acceptedAnswer": {"@type": "Answer", "text": "DVA-C03 replaced DVA-C02 on 1 December 2026. Most of the exam is still Lambda, API Gateway, DynamoDB, messaging and CI/CD, with new security topics around AI services."}}, {"@type": "Question", "name": "Are these DVA-C03 practice questions free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The 10 questions on this page are free, and every one shows the correct answer and why each other option is wrong."}}, {"@type": "Question", "name": "Where can I take full DVA-C03 practice exams?", "acceptedAnswer": {"@type": "Answer", "text": "The 6 timed DVA-C03 practice exams by Rayan Alami on Udemy each explain every answer option."}}]}
+<\/script>
 
 ## Related free question sets
 

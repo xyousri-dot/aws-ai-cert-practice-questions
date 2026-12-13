@@ -1,3 +1,9 @@
+---
+title: "Examen DVA-C03: preguntas en español 2026 con respuestas"
+description: "Preguntas del examen DVA-C03 en español 2026, gratis y con respuestas explicadas. 10 preguntas originales de AWS Developer Associate."
+last_modified_at: 2026-12-13
+---
+
 # DVA-C03 (español): 10 preguntas de práctica con explicación
 
 10 preguntas originales para el examen **AWS Certified Developer – Associate, en español**, escritas a partir de la [guía oficial del examen](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html). Cada pregunta tiene la explicación de todas las opciones y un enlace a la documentación de AWS. No son preguntas reales del examen.
@@ -261,5 +267,30 @@ Fuente: https://docs.aws.amazon.com/es_es/amazondynamodb/latest/developerguide/c
 Curso completo con 6 exámenes de práctica: [AWS Developer Associate DVA-C03: 6 Exámenes de Práctica (Udemy)](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-examenes-de-practica/?referralCode=17288BC687ADC6DF289A)
 
 *Aviso: el curso es nuestro. No está afiliado ni respaldado por AWS. Preguntas escritas con ayuda de IA y comprobadas con la documentación oficial.*
+
+## Más práctica de DVA-C03 y SAP-C03
+
+- [Preguntas de práctica DVA-C03 en español (dev.to)](https://dev.to/getnivaro/preguntas-de-practica-dva-c03-2026-8-preguntas-del-aws-developer-associate-con-explicacia3n-1po9)
+- [DVA-C03 practice questions in English](../dva-c03/)
+- [SAP-C03 preguntas en español](../sap-c03-es/)
+- [Exámenes de práctica DVA-C03 en español: 6 exámenes completos (Udemy)](https://www.udemy.com/course/aws-developer-associate-dva-c03-6-examenes-de-practica/?referralCode=17288BC687ADC6DF289A)
+
+## Preguntas frecuentes sobre el DVA-C03
+
+**¿Se puede hacer el examen DVA-C03 en español?**
+Sí. El DVA-C03 está disponible en español (Latinoamérica), además de inglés, japonés, coreano, portugués (Brasil) y chino simplificado.
+
+**¿Cuántas preguntas tiene el DVA-C03?**
+65 preguntas en 130 minutos. 50 cuentan para la nota y 15 no. La nota mínima para aprobar es 720 sobre 1000.
+
+**¿Son gratis estas preguntas de práctica?**
+Sí. Las 10 preguntas de esta página son gratis y cada una explica la respuesta correcta y por qué fallan las demás opciones.
+
+**¿Dónde encuentro exámenes de práctica completos del DVA-C03?**
+Los 6 exámenes de práctica del DVA-C03 en español de Rayan Alami en Udemy explican todas las opciones de cada pregunta.
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se puede hacer el examen DVA-C03 en español?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El DVA-C03 está disponible en español (Latinoamérica), además de inglés, japonés, coreano, portugués (Brasil) y chino simplificado."}}, {"@type": "Question", "name": "¿Cuántas preguntas tiene el DVA-C03?", "acceptedAnswer": {"@type": "Answer", "text": "65 preguntas en 130 minutos. 50 cuentan para la nota y 15 no. La nota mínima para aprobar es 720 sobre 1000."}}, {"@type": "Question", "name": "¿Son gratis estas preguntas de práctica?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las 10 preguntas de esta página son gratis y cada una explica la respuesta correcta y por qué fallan las demás opciones."}}, {"@type": "Question", "name": "¿Dónde encuentro exámenes de práctica completos del DVA-C03?", "acceptedAnswer": {"@type": "Answer", "text": "Los 6 exámenes de práctica del DVA-C03 en español de Rayan Alami en Udemy explican todas las opciones de cada pregunta."}}]}
+<\/script>
 
 [← Todas las certificaciones](../README.md)
